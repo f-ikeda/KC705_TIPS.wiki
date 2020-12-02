@@ -6,9 +6,9 @@ This page is currently only available in Japanese.
 
 | 番地 | サイズ | デフォルト値 | 意味 |
 :---:|:---:|:---:|:---:
-| 0x00 | 3 bit | 0b000 | Trigger Mode(0b000: TDC, 0b001: MCS) |
+| 0x00 | 1 byte | 0x00 | 下位3 bitがTrigger Mode(0b000: TDC, 0b001: MCS, etc) |
 | 0x01 | 1 byte | 0x00 | データ転送(0x00: Stop, 0x01: Start) |
-| 0x02 | 1 byte | 0x00 | Reset |
+| 0x02 | 1 byte | 0x00 | 0x01: Reset |
 | 0x03 | 1 byte | 0x0? | 下位4 bitがBOARD_ID |
 | 0x04 | 1 byte | 0x00 | NC |
 | 0x05 | 1 byte | 0x00 | NC |
