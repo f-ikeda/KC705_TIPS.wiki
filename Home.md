@@ -27,5 +27,9 @@ This page is currently only available in Japanese.
 RBCPを利用
   - 読み込み  
 `data = rbcp.read(読み込むレジスタの番地,読み込むデータのサイズ(byte単位))`  
-例.) 番地`0x0C`にあるFooter(`1 byte`)を読み込む場合  
-`data = rbcp.read(0x0C,1)`
+例.) 番地`0x0C`にあるFooterの値(`1 byte`)を読み込む場合  
+`data = rbcp.read(0x0C,1)`  
+  - 書き込み  
+`rbcp.write(書き込むレジスタの番地,"書き込む値")`  
+例.) 番地`0x0C`にあるFooterの値(1 byte)を`0xAB`に書き換える場合  
+`rbcp.write(0x0C,"\xAB")`
