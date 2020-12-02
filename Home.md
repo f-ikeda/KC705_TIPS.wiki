@@ -32,4 +32,4 @@ RBCPを利用
   - 書き込み  
 `rbcp.write(書き込むレジスタの番地,"書き込む値")`  
 例.) 番地`0x0C`にあるFooterの値(1 byte)を`0xAB`に書き換える場合  
-`rbcp.write(0x0C,"\xAB")`
+`rbcp.write(0x0C,str(0xAB))`
