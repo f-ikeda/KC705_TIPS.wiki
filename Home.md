@@ -21,4 +21,11 @@ This page is currently only available in Japanese.
 | 0x0C | 1 byte | 0xAA | Footer |
 | 0x0D | 1 byte | 0xAA | Footer |
 | 0x0E | 1 byte | 0xAA | Footer |
-| 0x0F | 1 byte | 0xAA | Footer |
+| 0x0F | 1 byte | 0xAA | Footer |  
+
+- レジスタの読み書き(UDP)  
+RBCPを利用
+  - 読み込み  
+`data = rbcp.read(読み込むレジスタの番地,読み込むデータのサイズ(byte単位))`  
+例.) 番地`0x0C`にあるFooter(`1 byte`)を読み込む場合  
+`data = rbcp.read(0x0C,1)`
