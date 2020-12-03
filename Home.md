@@ -13,7 +13,7 @@ This page is currently only available in Japanese.
 | 0x04 | 1 byte | 0x00 | NC |
 | 0x05 | 1 byte | 0x00 | NC |
 | 0x06 | 1 byte | 0x00 | 16 bitのSpill Countのうち上位8 bit |
-| 0x07 | 1 byte | 0x01 | 16 bitのSpill Countのうち下位8 bit |
+| 0x07 | 1 byte | 0x00 | 16 bitのSpill Countのうち下位8 bit |
 | 0x08 | 1 byte | 0x01 | Header |
 | 0x09 | 1 byte | 0x23 | Header |
 | 0x0A | 1 byte | 0x45 | Header |
