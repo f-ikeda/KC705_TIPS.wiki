@@ -45,3 +45,4 @@ RBCPを利用
 (ほぼ全ての？)レジスタは同期リセット  
 
   - **タイミングチャート**  
+![timing-chart](https://user-images.githubusercontent.com/71382123/104121894-0edc3380-5385-11eb-83c5-4fd0641d3d94.png)  
