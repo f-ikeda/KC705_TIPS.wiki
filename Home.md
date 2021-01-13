@@ -45,4 +45,8 @@ RBCPを利用
 (ほぼ全ての？)レジスタは同期リセット  
 
   - **タイミングチャート**  
-![timing-chart](https://user-images.githubusercontent.com/71382123/104121894-0edc3380-5385-11eb-83c5-4fd0641d3d94.png)  
+![timing-chart](https://user-images.githubusercontent.com/71382123/104121894-0edc3380-5385-11eb-83c5-4fd0641d3d94.png) 
+
+- **その他(個人的なメモ)**  
+  - **np.append()は遅い**  
+おそらく、numpyはCで書かれているので、動的な配列の確保に手間取って、np.append()される度に新たにメモリーを確保している。とにかく、np.append()は遅い。（どうしてもfor文と組み合わせるなら、listで処理してから、最後にndarrayに変えた方がましなはず）
